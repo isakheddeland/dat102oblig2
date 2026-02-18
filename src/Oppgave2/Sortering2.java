@@ -5,7 +5,7 @@ import java.util.Random;
 public class Sortering2 {
 
 
-    public void insertionSort(Integer[] a) {
+    public static void insertionSort(Integer[] a) {
         for (int i = 1; i < a.length; i++) {
             int temp = a[i];
             int j = i - 1;
@@ -21,10 +21,10 @@ public class Sortering2 {
     }
 
 
-    public void selectionSort(Integer[] a) {
+    public static void selectionSort(Integer[] a) {
         for (int i = 0; i < a.length; i++) {
 
-            int minIndex = 1;
+            int minIndex = i;
 
             for (int j = i + 1; j < a.length; j++) {
                 if (a[j] < a[minIndex]) {
@@ -73,14 +73,14 @@ public class Sortering2 {
         return i + 1;
     }
 
-    public void mergeSort(Integer[] a) {
+    public static void mergeSort(Integer[] a) {
         if (a.length <= 1) {
             return;
         }
         mergeSort(a, 0, a.length - 1);
     }
 
-    private void mergeSort(Integer[] a, int left, int right){
+    private static void mergeSort(Integer[] a, int left, int right){
         if(left < right){
             int mid = (left + right) / 2;
 
@@ -91,7 +91,7 @@ public class Sortering2 {
         }
     }
 
-    private void merge(Integer[] a, int left, int mid, int right){
+    private static void merge(Integer[] a, int left, int mid, int right){
         int n1 = mid - left + 1;
         int n2 = right - mid;
 
